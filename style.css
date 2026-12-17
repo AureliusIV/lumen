@@ -1,0 +1,127 @@
+/* ===================================================================
+   LUMEN LIBRARY STYLES - search for "[n]" to jump between sections
+   [1] Colors & fonts   [2] Page & lamp glow   [3] Title
+   [4] Bookcase & shelves   [5] Books   [6] Picture frame
+   [7] Entry list & reader   [8] Mobile
+   =================================================================== */
+
+/* [1] COLORS & FONTS - change the whole mood from here */
+:root {
+  --wall: #121a22;          /* background behind the bookcase */
+  --glow: rgba(255, 196, 110, .22); /* warm lamp light */
+  --wood: #3a2415;          /* bookcase frame */
+  --wood-light: #5a3a22;    /* shelf planks */
+  --brass: #c9a25a;         /* gold trim, frame, accents */
+  --paper: #eadfc6;         /* reading page */
+  --ink: #2b2118;           /* text on paper */
+  --text-soft: #c9bfa8;     /* text on dark wall */
+  --font-display: "IM Fell English", Georgia, serif;
+  --font-body: "Cormorant Garamond", Georgia, serif;
+}
+
+/* [2] PAGE & LAMP GLOW */
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh;
+  font-family: var(--font-body); font-size: 1.2rem; color: var(--text-soft);
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 38%, var(--glow), transparent 70%),
+    var(--wall);
+  background-attachment: fixed;
+}
+#app { max-width: 980px; margin: 0 auto; padding: 2.5rem 1.2rem 4rem; }
+.view { display: none; }
+.view.active { display: block; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+/* [3] TITLE */
+.hero { text-align: center; margin-bottom: 2.2rem; }
+.hero h1 {
+  font-family: var(--font-display); font-weight: 400; font-size: clamp(2.6rem, 8vw, 4.4rem);
+  margin: 0 0 .6rem; color: #f3e4bd; letter-spacing: .02em;
+  text-shadow: 0 0 28px rgba(255, 196, 110, .45);
+}
+.tagline { max-width: 36em; margin: 0 auto; line-height: 1.55; font-style: italic; }
+
+/* [4] BOOKCASE & SHELVES */
+.bookcase {
+  background: linear-gradient(90deg, #2a190d, var(--wood) 8%, var(--wood) 92%, #2a190d);
+  border: 10px solid var(--wood-light); border-radius: 6px 6px 2px 2px;
+  padding: 1rem 1rem 0; box-shadow: 0 30px 60px rgba(0,0,0,.55), inset 0 0 40px rgba(0,0,0,.6);
+}
+.shelf-row {
+  display: flex; align-items: flex-end; justify-content: center; gap: 1.2rem;
+  min-height: 190px; padding: 0 .5rem;
+  border-bottom: 16px solid var(--wood-light);   /* the shelf plank */
+  box-shadow: 0 6px 10px -4px rgba(0,0,0,.6);
+  margin-bottom: 1rem;
+}
+.shelf-row.mid { min-height: 330px; }
+.books { display: flex; align-items: flex-end; gap: 4px; flex: 1; justify-content: center; }
+
+/* [5] BOOKS */
+.book {
+  --c: #7a3b3b;                       /* set per book from script.js */
+  position: relative; border: 0; padding: 10px 0;
+  color: #f1e4c4; font-family: var(--font-display); font-size: 1rem; letter-spacing: .04em;
+  writing-mode: vertical-rl; text-orientation: mixed;
+  background: linear-gradient(90deg, rgba(0,0,0,.35), transparent 25%, rgba(255,255,255,.08) 55%, rgba(0,0,0,.4)), var(--c);
+  border-radius: 3px 3px 1px 1px;
+  box-shadow: 2px 0 4px rgba(0,0,0,.5);
+  transition: transform .2s ease;
+}
+.book::before, .book::after {          /* brass bands on the spine */
+  content: ""; position: absolute; left: 0; right: 0; height: 3px; background: var(--brass); opacity: .7;
+}
+.book::before { top: 12px; }
+.book::after { bottom: 12px; }
+.book:hover, .book:focus-visible { transform: translateY(-10px); }
+
+/* [6] PICTURE FRAME - no photo, no caption */
+.frame { margin: 0 0 1.2rem; flex: 0 0 auto; }
+.frame-photo {
+  width: 190px; aspect-ratio: 3 / 4; overflow: hidden;
+  background: linear-gradient(160deg, #1b1510, #2a2017);   /* empty matte */
+  border: 14px solid var(--brass); outline: 6px solid #6b4f22; outline-offset: -2px;
+  box-shadow: 0 0 0 6px #3d2b14, 0 10px 24px rgba(0,0,0,.65), inset 0 0 22px rgba(0,0,0,.7);
+}
+.frame-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* [7] ENTRY LIST & READER */
+.back, .pager button {
+  background: none; border: 1px solid var(--brass); color: var(--brass);
+  padding: .4rem 1rem; border-radius: 3px; margin-bottom: 1.4rem;
+}
+.back:hover, .pager button:hover:not(:disabled) { background: var(--brass); color: var(--wood); }
+.page {
+  background: var(--paper); color: var(--ink); padding: clamp(1.4rem, 5vw, 3rem);
+  border-radius: 3px; box-shadow: 0 20px 50px rgba(0,0,0,.5);
+}
+.page h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 .3rem; }
+.blurb, .date { font-style: italic; opacity: .75; margin: 0 0 1.6rem; }
+.entry-list { list-style: none; margin: 0; padding: 0; }
+.entry-list li { border-top: 1px solid rgba(43,33,24,.25); }
+.entry-list a {
+  display: flex; justify-content: space-between; gap: 1rem; padding: .9rem .2rem;
+  color: inherit; text-decoration: none; font-size: 1.3rem;
+}
+.entry-list a:hover { background: rgba(201,162,90,.22); }
+.entry-list .when { font-style: italic; opacity: .6; font-size: 1rem; white-space: nowrap; align-self: center; }
+.empty-note { font-style: italic; }
+.letter .body { max-width: 34em; line-height: 1.75; font-size: 1.3rem; }
+.letter .body p { margin: 0 0 1.1em; }
+.pager { display: flex; justify-content: space-between; margin-top: 2rem; }
+.pager button { margin: 0; }
+.pager button:disabled { opacity: .3; cursor: default; }
+
+/* [8] MOBILE */
+@media (max-width: 700px) {
+  .shelf-row.mid { flex-direction: column; align-items: center; min-height: 0; padding-top: 1rem; }
+  .shelf-row.mid .frame { order: -1; margin-bottom: 1.4rem; }
+  .shelf-row.mid .books { min-height: 150px; }
+  .frame-photo { width: 160px; }
+  .shelf-row { min-height: 170px; gap: .5rem; }
+  .book { font-size: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) { .book { transition: none; } }
