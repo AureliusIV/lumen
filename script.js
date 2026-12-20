@@ -18,11 +18,11 @@ const BOOKS = [
   { id: "knowledge", title: "Things I Learned",  blurb: "Little pieces of knowledge, for you.",   file: "entries/knowledge.txt", shelf: "top",      color: "#7a3b3b", height: 165, width: 46 },
   { id: "lament",    title: "Letters of Lament", blurb: "For the heavy nights, held gently.",     file: "entries/lament.txt",    shelf: "top",      color: "#2c3e66", height: 140, width: 38 },
   { id: "morning",   title: "Mornings",          blurb: "Words to wake up to.",                   file: "entries/morning.txt",   shelf: "midLeft",  color: "#8a6a2a", height: 160, width: 36 },
-  { id: "sorry",     title: "Apologies",         blurb: "Things I owe you in words.",             file: "entries/sorry.txt",     shelf: "midLeft",  color: "#5b3a63", height: 190, width: 44 },
+  { id: "literature",     title: "Literature",        blurb: "For things written to be analyzed.",     file: "entries/literature.txt", shelf: "midLeft",  color: "#5b3a63", height: 190, width: 44 },
   { id: "memory",    title: "Remembering",       blurb: "Moments worth keeping.",                 file: "entries/memory.txt",    shelf: "midRight", color: "#7d4a2a", height: 175, width: 42 },
-  { id: "promise",   title: "Promises",          blurb: "What I mean to keep.",                   file: "entries/promise.txt",   shelf: "midRight", color: "#3a4a3a", height: 150, width: 38 },
+  { id: "passing",   title: "Passing By",        blurb: "Drifting thoughts that linger.",         file: "entries/passing.txt",   shelf: "midRight", color: "#3a4a3a", height: 150, width: 38 },
   { id: "night",     title: "Quiet Nights",      blurb: "For when the world is asleep.",          file: "entries/night.txt",     shelf: "bottom",   color: "#1f3a4d", height: 160, width: 42 },
-  { id: "unsent",    title: "Unsent",            blurb: "Things that found no other place.",      file: "entries/unsent.txt",    shelf: "bottom",   color: "#6b2f45", height: 145, width: 36 },
+  { id: "poiesis",    title: "Poiesis",           blurb: "The emergence of words.",                file: "entries/poiesis.txt",    shelf: "bottom",   color: "#6b2f45", height: 145, width: 36 },
   { id: "someday",   title: "Someday",           blurb: "Letters to the future us.",              file: "entries/someday.txt",   shelf: "bottom",   color: "#8a5a2a", height: 175, width: 46 }
 ];
 
