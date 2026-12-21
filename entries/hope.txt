@@ -2,23 +2,27 @@
 // Each entry: TITLE, DATE, a line with ---, then the text.
 // Put a line with === between entries. Blank line = new paragraph.
 
-TITLE: Placeholder Entry 1
-DATE: 2026-12-17
+TITLE: A tomorrow
+DATE: 2026-12-20
 ---
-This is placeholder text for "Letters of Hope", entry 1. Replace it with your own words.
+My dearest Gelai,
 
-A second paragraph looks like this.
-===
-TITLE: Placeholder Entry 2
-DATE: 2026-12-18
----
-This is placeholder text for "Letters of Hope", entry 2. Replace it with your own words.
+There was a time where in the midst of our peace, I was so uncertain about our future. I thought about all the negative possibilities that could happened, to the point where I seemingly trapped myself in my own thoughts. Even now, I sometimes fall into this trap. But God knows that this uncertainty is not to be mistaken with the truth. Even if these thoughts have a breadth of truth, it should never be the pillar on which I build the future I want to envision with you. 
 
-A second paragraph looks like this.
-===
-TITLE: Placeholder Entry 3
-DATE: 2026-12-19
----
-This is placeholder text for "Letters of Hope", entry 3. Replace it with your own words.
+I am still uncertain, yet now with hope. I ask God to take away from me the trap which I kept falling into. It still lingers in the back of my mind, but I know that these thoughts are not mine, and I should never claim it as mine. I have hope for the both of us to grow into something bigger than we will ever imagine. And that growth is already starting, but its just that sometimes we tend to take it for granted. Which is why I want to acknowledge that growth for the both of us.
 
-A second paragraph looks like this.
+A tomorrow is coming. The sun rises. The sky will mingle once more with the birds and the clouds.
+The world will go on. In the midst of the universe's routine, I hope we never grow too accustomed to the beauty of having each other. That amidst the ordinary passing of days, we never forget that what we have is something worth being grateful for. There will be days when loving each other feels effortless, and there will be days when it asks more of us than we initially thought we could give. There will be things we understand, and things we will have to learn to understand. But I hope that in all these days, we continue choosing to grow, not only alongside one another, but also into individuals who can love each other better.
+
+I do not want to spend the days we are given mourning futures that have not happened. I do not want to let the fear of losing something beautiful prevent me from appreciating that it is here, right in front of me. I want to be present. I want to celebrate the little things, acknowledge the quiet improvements, and find joy in the seemingly insignificant moments that make up our days. I want to learn to love you without constantly anticipating the ways in which I could lose you.
+
+And perhaps that is what faith asks of me, too. To trust God with what I cannot see, to surrender what I cannot control, and to remain grateful for what He has allowed me to experience. I cannot promise that I will never be uncertain again, nor can I promise that I will always know what tomorrow holds. But I can pray that my uncertainties never become louder than my willingness to love you. I can pray that we are given the patience to understand each other, the humility to acknowledge our shortcomings, and the courage to keep becoming better.
+
+So, my dearest, here is to tomorrow. To the mornings we have yet to witness, the conversations we have yet to share, the lessons we have yet to learn, and the versions of ourselves we have yet to become. I hope we never lose sight of how far we have come, even when there is still so much farther to go.
+
+And when tomorrow finally comes, I hope I will not be too occupied wondering what the next day might take away from us. Instead, I hope I will look at you, recognize the grace in having you beside me, and thank God for another day that I get to call you mine.
+
+With all the hope in my heart,
+
+Yours, always.
+
