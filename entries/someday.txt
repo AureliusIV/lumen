@@ -1,20 +1,23 @@
-TITLE: Placeholder Entry 1
+TITLE: Travel
 DATE: 2026-12-17
 ---
-This is placeholder text for "Someday", entry 1. Replace it with your own words.
+My dearest Gelai,
 
-A second paragraph looks like this.
-===
-TITLE: Placeholder Entry 2
-DATE: 2026-12-18
----
-This is placeholder text for "Someday", entry 2. Replace it with your own words.
+This collection will be for letters to our future. This first letter is addressed to a part of our future where, hopefully, we are traveling somewhere together, wherever that place may be.
 
-A second paragraph looks like this.
-===
-TITLE: Placeholder Entry 3
-DATE: 2026-12-19
----
-This is placeholder text for "Someday", entry 3. Replace it with your own words.
+I wonder where we will find ourselves when you finally get to read this. Perhaps we will be somewhere far from home, in a city whose streets we have yet to learn, or somewhere quiet, where the only thing on our itinerary is to enjoy each other's company. I do not particularly mind where we end up. There is a certain comfort in knowing that, wherever the destination may be, I get to experience it with you.
 
-A second paragraph looks like this.
+I imagine us taking photographs of places we have never seen, trying food whose names we can barely pronounce, getting lost in unfamiliar streets, and finding ourselves laughing over things that would probably make little sense to anyone else. Perhaps we will disagree over which direction to take, miss a turn, or arrive somewhere later than we intended. But I hope that even these little inconveniences become stories we will fondly retell. After all, I think there is something beautiful about discovering a place together, especially when neither of us knows quite what to expect.
+
+I also hope that we learn to appreciate the moments in between. The long rides, the quiet mornings in a hotel room, the waiting at terminals, the exhaustion after a full day of exploring, and the simple comfort of having someone beside you. I imagine that, someday, these ordinary moments will become just as memorable as the destinations themselves.
+
+And when we finally return home, I hope we bring more than souvenirs and photographs. I hope we bring stories, new perspectives, and a greater appreciation for the world beyond the little corners we have grown accustomed to. More than anything, I hope we come home with the knowledge that we have made another set of memories together.
+
+I do not know how many places we will visit, how far we will travel, or how much time and preparation each journey will require. But I would like to think that we will have many opportunities to discover the world together. Until then, let us keep dreaming of the places we wish to see and working towards the days when those dreams become part of our reality.
+
+Wherever we go, Gelai, I hope we never become so preoccupied with reaching our destination that we forget to enjoy the journey. And if there is one thing I would always choose to bring along, it would be you.
+
+Here's to all the places we have yet to see, the roads we have yet to take, and the memories we have yet to make.
+
+With love,
+Your future travel companion.
