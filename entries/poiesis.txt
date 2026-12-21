@@ -1,20 +1,20 @@
-TITLE: Placeholder Entry 1
+TITLE: Poiesis
 DATE: 2026-12-17
 ---
-This is placeholder text for "Apologies", entry 1. Replace it with your own words.
+My dearest Gelai,
 
-A second paragraph looks like this.
-===
-TITLE: Placeholder Entry 2
-DATE: 2026-12-18
----
-This is placeholder text for "Apologies", entry 2. Replace it with your own words.
+Poiesis is a Greek term in philosophy that simply means "the process of emergence of something that did not previously exist." I have used this term before in a collection of poems addressed to a close friend before, but I wish to use it once again as the title for this collection. Poiesis is essentially "creation." Which is why this collection will feature poems of different styles. Below is a short ballad. 
 
-A second paragraph looks like this.
-===
-TITLE: Placeholder Entry 3
-DATE: 2026-12-19
----
-This is placeholder text for "Apologies", entry 3. Replace it with your own words.
+Before the world had learned to bloom,
+And stars had found their place,
+A lonely voice arose from gloom
+And gave the void its grace.
 
-A second paragraph looks like this.
+It spoke, and mountains rose from clay;
+It sang, and rivers ran.
+For all that lives was once a thought,
+Before it ever began.
+
+With love,
+
+Yours, always.
